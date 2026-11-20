@@ -1,4 +1,4 @@
-package com.campuslab.ms_campuslab_audit.service;
+package com.campuslab.ms_campuslab_audit.Service;
 
 import java.util.Map;
 import org.springframework.boot.json.JsonParserFactory;
