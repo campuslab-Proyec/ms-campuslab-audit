@@ -91,8 +91,13 @@
 			<scope>test</scope>
 		</dependency>
 		<dependency>
+<<<<<<< HEAD
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-kafka</artifactId>
+=======
+			<groupId>org.springframework.kafka</groupId>
+			<artifactId>spring-kafka</artifactId>
+>>>>>>> e9f83a5865fa49043ce111e615b48365f944bfce
 		</dependency>
 	</dependencies>
 
