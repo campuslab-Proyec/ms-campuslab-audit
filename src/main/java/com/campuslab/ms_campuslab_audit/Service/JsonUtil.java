@@ -1,7 +1,6 @@
 package com.campuslab.ms_campuslab_audit.Service;
 
 import java.util.Map;
-<<<<<<< HEAD
 
 import org.springframework.boot.json.JsonParserFactory;
 
@@ -12,17 +11,6 @@ final class JsonUtil {
     }
 
     static String toJson(Map<String, Object> map) {
-=======
-import org.springframework.boot.json.JsonParserFactory;
-
-public final class JsonUtil {
-
-    private JsonUtil() {
-        // Private constructor to prevent instantiation
-    }
-
-    public static String toJson(Map<String, Object> map) {
->>>>>>> e9f83a5865fa49043ce111e615b48365f944bfce
         StringBuilder sb = new StringBuilder("{");
         boolean first = true;
         for (Map.Entry<String, Object> e : map.entrySet()) {
@@ -43,26 +31,12 @@ public final class JsonUtil {
         return sb.append('}').toString();
     }
 
-<<<<<<< HEAD
     static Map<String, Object> parse(String json) {
-=======
-    public static Map<String, Object> parse(String json) {
->>>>>>> e9f83a5865fa49043ce111e615b48365f944bfce
         return JsonParserFactory.getJsonParser().parseMap(json);
     }
 
     private static String escape(String s) {
-<<<<<<< HEAD
         return s.replace("\\", "\\\\").replace("\"", "\\\"")
                 .replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t");
     }
 }
-=======
-        return s.replace("\\", "\\\\")
-                .replace("\"", "\\\"")
-                .replace("\n", "\\n")
-                .replace("\r", "\\r")
-                .replace("\t", "\\t");
-    }
-}
->>>>>>> e9f83a5865fa49043ce111e615b48365f944bfce

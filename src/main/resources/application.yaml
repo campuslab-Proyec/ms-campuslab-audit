@@ -23,11 +23,6 @@ spring:
     locations: classpath:db/migration
 
   kafka:
-<<<<<<< HEAD
-    bootstrap-servers: localhost:9092
-    consumer:
-      auto-offset-reset: earliest
-=======
     bootstrap-servers: ${SPRING_KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
     consumer:
       auto-offset-reset: earliest
@@ -35,7 +30,6 @@ spring:
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
       value-serializer: org.apache.kafka.common.serialization.StringSerializer
 
->>>>>>> e9f83a5865fa49043ce111e615b48365f944bfce
   security:
     oauth2:
       resourceserver:
